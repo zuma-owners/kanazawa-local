@@ -101,7 +101,7 @@ These buses don't need a transfer, but they cost more than the train and bus. Pr
 5. Allow at least a few hours in the museum. Your ticket lets you go out and come back in on the same day.
 6. Return to Fukui and take the Shinkansen back to Kanazawa for dinner.
 
-If you're choosing between day trips, the [Kaga Onsen day trip](/articles/kaga-onsen-day-trip/) is on the same Shinkansen line and pairs well with a cold day. The [Shirakawa-go day trip](/articles/shirakawa-go-day-trip/) goes the other way, by bus into the mountains.
+If you're choosing between day trips, the [Kaga Onsen day trip](/articles/kaga-onsen-day-trip/) is on the same Shinkansen line and pairs well with a cold day. The [Shirakawa-go day trip](/articles/shirakawa-go-day-trip/) goes the other way, by bus into the mountains. Travelling as a family? My [guide to Kanazawa with kids](/articles/kanazawa-with-kids/) covers child prices, strollers and trains.
 
 ## Official links
 
