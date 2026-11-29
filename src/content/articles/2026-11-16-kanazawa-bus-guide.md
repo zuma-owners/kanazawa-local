@@ -67,6 +67,7 @@ The **Kanazawa 1-day free pass** (金沢市内1日フリー乗車券) costs **¥
 - **What it doesn't cover:** the Light-Up Bus, sightseeing tour buses and highway buses.
 - It is valid only on the date printed on it. Show it to the driver when you get off.
 - Showing the pass also gets you discounts at a number of museums and attractions.
+- Want to mix buses and cycling? Norimasshi Kanazawa also sells a bus + bike-share 1-day ticket. See my [Machinori bike share guide](/articles/machinori-bike-share-kanazawa/).
 
 ## Other buses you might see
 
