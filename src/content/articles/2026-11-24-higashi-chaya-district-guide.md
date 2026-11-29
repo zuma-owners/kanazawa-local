@@ -17,7 +17,7 @@ Higashi Chaya is the picture on most Kanazawa posters: a narrow stone street, tw
 
 A *chaya* (茶屋) here is not a café. It is a teahouse where geiko, as geisha are called in Kanazawa, entertain guests with music, dance and conversation. In 1820, the city's teahouses were moved into a few set districts away from the centre, and Higashi ("east") Chaya was one of them. The teahouse Shima dates from that same year.
 
-Kanazawa has three geisha districts: **Higashi Chaya**, **Nishi Chaya** and **Kazuemachi**. Higashi is the largest and the most visited.
+Kanazawa has three geisha districts: **Higashi Chaya**, **Nishi Chaya** and **Kazuemachi**. Higashi is the largest and the most visited. (The other two are covered in my guide to [Nishi Chaya and Kazuemachi](/articles/nishi-chaya-kazuemachi-guide/).)
 
 The national listing for the district, which I found on the Agency for Cultural Affairs' Japanese site, adds some detail that is hard to find in English. The area was selected as a national **Important Preservation District for Groups of Traditional Buildings** (重要伝統的建造物群保存地区, *jūyō dentōteki kenzōbutsugun hozon chiku*) on **November 14, 2001**. It covers only about **1.8 hectares**, and its teahouse buildings date from the late Edo period to the early Meiji period. In other words, it is a real old neighbourhood, not a reconstruction, and it is small enough to walk end to end in a few minutes.
 
