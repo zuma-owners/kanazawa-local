@@ -38,7 +38,7 @@ The round glass building is the easy first stop, because **the public zone is fr
 
 ### D.T. Suzuki Museum
 
-A small, quiet museum about D.T. Suzuki, the Kanazawa-born writer who introduced Zen Buddhism to readers in the West. It is small and quiet, which makes it a calm break on a wet afternoon. Adults pay **¥310**. Over-65s pay ¥210 and high school students and younger are free. It is closed on **Mondays** and from **December 29 to January 3**.
+A small, quiet museum about D.T. Suzuki, the Kanazawa-born writer who introduced Zen Buddhism to readers in the West. It is small and quiet, which makes it a calm break on a wet afternoon. Adults pay **¥310**. Over-65s pay ¥210 and high school students and younger are free. It is closed on **Mondays** and from **December 29 to January 3** (some of its pages say December 28 to January 4). For the garden, the rules and how to get there, see my [D.T. Suzuki Museum guide](/articles/dt-suzuki-museum-guide/).
 
 ### National Crafts Museum
 
