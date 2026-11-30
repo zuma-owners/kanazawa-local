@@ -85,7 +85,7 @@ The nearest bus stop is **Hirokoji** (広小路), about 3 minutes away. From Kan
 
 There is no car park, and the temple asks visitors to come by public transport, because a full car park nearby can make you miss your slot.
 
-Myoryuji sits in the Teramachi temple district, in the same area as the Nishi Chaya district, so the two fit into one half-day. If you liked the teahouse streets, compare them with [Higashi Chaya](/articles/higashi-chaya-district-guide/) on the other side of town.
+Myoryuji sits in the [Teramachi temple district](/articles/teramachi-temple-district-guide/), in the same area as the Nishi Chaya district, so the two fit into one half-day. If you liked the teahouse streets, compare them with [Higashi Chaya](/articles/higashi-chaya-district-guide/) on the other side of town.
 
 ## Say it in Japanese
 

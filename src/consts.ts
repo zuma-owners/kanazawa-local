@@ -29,7 +29,7 @@ export const SOCIAL: { label: string; url: string | null } = {
 };
 
 // Guide ページの「最終更新日」。毎月最初の実行時に更新する。
-export const GUIDE_UPDATED = '2026-11-13';
+export const GUIDE_UPDATED = '2026-12-01';
 
 export type Area = { slug: string; name: string; ja: string; blurb: string };
 
