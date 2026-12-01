@@ -46,7 +46,7 @@ Japan's national museum of modern crafts moved to Kanazawa from Tokyo. According
 
 ### Ishikawa Prefectural Museum of Art
 
-The prefecture's own art museum stands next to the National Crafts Museum. It has **no regular weekly closing day**, which makes it a useful plan B on a Monday. The collection galleries cost **¥370** for adults (¥290 for over-65s and university students). Special exhibitions have their own prices. Two things to know: the galleries close for exhibition changes (on the official calendar for this winter: **December 8–11, 2026**, **December 29, 2026 to January 3, 2027**, and **January 25 to February 10, 2027**), and sometimes only one of the two floors is open.
+The prefecture's own art museum stands next to the National Crafts Museum. It has **no regular weekly closing day**, which makes it a useful plan B on a Monday. The collection galleries cost **¥370** for adults (¥290 for over-65s and university students). Special exhibitions have their own prices. Two things to know: the galleries close for exhibition changes (on the official calendar for this winter: **December 8–11, 2026**, **December 29, 2026 to January 3, 2027**, and **January 25 to February 10, 2027**), and sometimes only one of the two floors is open. For the History Museum and Kaga Honda Museum next door, see my [guide to the museum area behind Kenrokuen](/articles/honda-no-mori-museum-area/).
 
 ## What about a rainy Monday?
 
