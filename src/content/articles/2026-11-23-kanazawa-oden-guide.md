@@ -15,7 +15,7 @@ I'm ZUMA, an English coach who lives next door to Kanazawa. This page doesn't re
 
 Oden is found all over Japan, from convenience store counters to old restaurants. The basic idea is always the same: daikon radish, eggs, fish cakes, tofu and other ingredients sit in a warm broth for hours and slowly take on its flavor. You pick what you want, and it comes to you in a shallow bowl with a little of the broth.
 
-In Kanazawa, according to the city's official tourism site, the broth is gentle and savory, built on kombu (kelp) and dried fish flakes. Every restaurant makes its own, so the taste changes from place to place. Some use local seasonings, such as soy sauce from Ono, a district of Kanazawa, and salt from the Noto Peninsula.
+In Kanazawa, according to the city's official tourism site, the broth is gentle and savory, built on kombu (kelp) and dried fish flakes. Every restaurant makes its own, so the taste changes from place to place. Some use local seasonings, such as soy sauce from [Ono](/articles/ono-soy-sauce-town-kanazawa/), a district of Kanazawa, and salt from the Noto Peninsula.
 
 If you have eaten oden elsewhere in Japan, the broth may feel lighter in color than you expect. The difference is in the ingredients.
 
