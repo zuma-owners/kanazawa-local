@@ -63,6 +63,7 @@ The streets are public, so you can walk them at any hour. A few things to plan a
 - **For fewer people,** go early. The tourism association lists early-morning sightseeing as one of the district's features, and the street is much easier to photograph before the day crowds arrive. It tends to be busiest in the middle of the day, so late afternoon is another option.
 - **In the evening,** the public teahouses are closed, so think of it as a short walk after dinner rather than a sightseeing stop.
 - **In winter,** Shima closes at 17:00, and it gets dark early. Wear shoes with grip if there is snow (see my [winter guide](/articles/kanazawa-winter-guide/)).
+- **If it's too crowded,** walk uphill behind the teahouses into the quiet [Utatsuyama temple area](/articles/utatsuyama-temple-area-guide/).
 
 A common one-day order is the garden early in the morning (my [Kenrokuen guide](/articles/kenrokuen-garden-guide/) explains free early entry), then Higashi Chaya in the afternoon. My [first-timer's itinerary](/articles/kanazawa-first-time-itinerary/) builds a full day around that.
 
