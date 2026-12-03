@@ -19,7 +19,7 @@ By highway bus. There is no train to Shirakawa-go.
 
 - **Where it leaves:** Kanazawa Station, **West Exit** (金沢駅西口, *Kanazawa-eki nishi-guchi*). Note that this is the west side, not the side with the big wooden gate.
 - **Who runs it:** several bus companies share the route, including Nohi Bus and Hokutetsu (Hokuriku Railroad), so the bus may not have the company name you expect. What matters is the destination: 白川郷 (Shirakawa-gō).
-- **How long:** about 1 hour 15 to 1 hour 25 minutes on the current timetable. Some buses stop at **Gokayama Sugenuma**, another thatched-roof village, but the timetable says that stop is served only from April 1 to November 30.
+- **How long:** about 1 hour 15 to 1 hour 25 minutes on the current timetable. Some buses stop at **Gokayama Sugenuma**, another thatched-roof village, but the timetable says that stop is served only from April 1 to November 30. (For Gokayama in winter, see my [Gokayama day trip guide](/articles/gokayama-day-trip/).)
 - **Where you arrive:** the **Shirakawa-go Bus Terminal**, a short walk from the village. The tourist association's office is inside the terminal.
 
 There are several departures a day in each direction. **The timetable and fares change on December 1, 2026**, so if you are travelling in December or later, use the new timetable on the official page, not an older blog post or screenshot.
