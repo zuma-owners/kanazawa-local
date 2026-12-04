@@ -66,7 +66,7 @@ In central Kanazawa, **Oyama Shrine** is the obvious choice. Its notice for this
 | January 2–3 | 6:00 – 21:00 |
 | January 4–6 | 6:00 – 20:00 |
 
-Midnight on January 1 and the first three days are the busiest. If you prefer fewer people, go on the morning of January 4 or later. Hand-written goshuin stamps are replaced with pre-written slips from December 20 to January 15. Everything else is in my [Oyama Shrine guide](/articles/oyama-shrine-guide/).
+Midnight on January 1 and the first three days are the busiest. If you prefer fewer people, go on the morning of January 4 or later. Hand-written goshuin stamps are replaced with pre-written slips from December 20 to January 15. Everything else is in my [Oyama Shrine guide](/articles/oyama-shrine-guide/). For a bigger shrine outside the city, see my [Shirayama Hime Shrine guide](/articles/shirayama-hime-shrine-guide/).
 
 ## What about shops, restaurants and transport?
 
