@@ -24,7 +24,7 @@ There are two kinds of train on this route from Tokyo:
 
 The Kagayaki runs mainly in the morning and the evening, so in the middle of the day you will often be on a Hakutaka. Either way, you arrive at **Kanazawa Station**. The main sights, hotels and the Loop Bus are on the **East Exit** side, where the big wooden gate is.
 
-If you have a nationwide **Japan Rail Pass**, it covers the Hokuriku Shinkansen. You still need a seat reservation for the Kagayaki, and the top class, **Gran Class**, costs extra. Check the details of your own pass before you go.
+If you have a nationwide **Japan Rail Pass**, it covers the Hokuriku Shinkansen. You still need a seat reservation for the Kagayaki, and the top class, **Gran Class**, costs extra. Check the details of your own pass before you go. (JR West also sells regional passes for this route; I compare them in [JR Passes for Kanazawa](/articles/jr-pass-kanazawa/).)
 
 ## How do I get from Kyoto or Osaka to Kanazawa?
 
