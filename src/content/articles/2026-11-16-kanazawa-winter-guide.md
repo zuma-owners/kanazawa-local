@@ -58,7 +58,7 @@ Yes, at Kenrokuen. From October 16 to the end of February, the garden's regular 
 
 The other thing that changes is the daylight. Winter afternoons are short here, so plan your outdoor sightseeing for the morning and early afternoon, and keep museums, markets and dinner for later.
 
-Kenrokuen and Kanazawa Castle Park also have a winter evening light-up, usually on selected days in February. Listings for February 2027 show February 6 to 10 and the Saturdays after that, from 18:00, with free entry in the evening (unverified, as I could only find this on an event listing site so far). Check the prefecture's or the tourist association's official pages before you plan around it.
+Kenrokuen and Kanazawa Castle Park also have a winter evening light-up, usually on selected days in February. The Kanazawa City Tourism Association lists February 6 to 10, 13, 20 and 27, 2027, from 18:00 to 20:45, with free entry in the evening. My [Kanazawa events by month](/articles/kanazawa-events-by-month/) page has the other light-ups through the year.
 
 ## Is winter a good time to visit Kanazawa?
 
