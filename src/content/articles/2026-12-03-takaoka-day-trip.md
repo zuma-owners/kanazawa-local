@@ -103,7 +103,7 @@ If you have extra time, the tourism association highlights two old streets, both
 4. Add **Kojo Park**, Yamachosuji or Kanayamachi if you have time.
 5. Return to Kanazawa from Takaoka by local train, or go back to Shin-Takaoka by Johana Line, bus or taxi for the Shinkansen.
 
-If you want more history before or after, Zuiryuji pairs well with the Maeda sites in Kanazawa: see my [Kanazawa Castle Park guide](/articles/kanazawa-castle-park-guide/) and the [Oyama Shrine guide](/articles/oyama-shrine-guide/), which is dedicated to the first Maeda lord. For other trips out of town, the [Shirakawa-go day trip](/articles/shirakawa-go-day-trip/) and the [Kaga Onsen day trip](/articles/kaga-onsen-day-trip/) are good options. For the Shinkansen basics, read my [guide to getting to Kanazawa](/articles/getting-to-kanazawa/).
+If you want more history before or after, Zuiryuji pairs well with the Maeda sites in Kanazawa: see my [Kanazawa Castle Park guide](/articles/kanazawa-castle-park-guide/) and the [Oyama Shrine guide](/articles/oyama-shrine-guide/), which is dedicated to the first Maeda lord. For other trips out of town, the [Shirakawa-go day trip](/articles/shirakawa-go-day-trip/) and the [Kaga Onsen day trip](/articles/kaga-onsen-day-trip/) are good options, and [Toyama city](/articles/toyama-city-day-trip/) is about 20 minutes from Kanazawa by Shinkansen. For the Shinkansen basics, read my [guide to getting to Kanazawa](/articles/getting-to-kanazawa/).
 
 ## Official links
 
