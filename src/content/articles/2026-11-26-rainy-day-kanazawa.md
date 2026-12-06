@@ -50,7 +50,7 @@ The prefecture's own art museum stands next to the National Crafts Museum. It ha
 
 ## What about a rainy Monday?
 
-Monday is the hard day. The 21st Century Museum's exhibitions, the D.T. Suzuki Museum and the National Crafts Museum are all closed. What still works:
+Monday is the hard day. The 21st Century Museum's exhibitions, the D.T. Suzuki Museum and the National Crafts Museum are all closed (my guide to [what's open on Mondays](/articles/kanazawa-mondays-closed-days/) has the full list). What still works:
 
 - **21st Century Museum free zone**, open 9:00 to 22:00 even on Mondays.
 - **Ishikawa Prefectural Museum of Art**, if it isn't between exhibitions.
