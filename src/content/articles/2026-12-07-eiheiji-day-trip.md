@@ -96,7 +96,7 @@ Eiheiji is in the mountains, so it can be colder and snowier than Kanazawa. My [
 4. Take an afternoon bus back to Fukui. **Don't miss the 16:20**, the last bus of the day.
 5. Return to Kanazawa by Shinkansen for dinner.
 
-If you want a quieter temple visit closer to town, the [Teramachi temple district](/articles/teramachi-temple-district-guide/) is a short bus ride from central Kanazawa. For Zen ideas in a modern setting, the [D.T. Suzuki Museum](/articles/dt-suzuki-museum-guide/) is in Kanazawa itself. And if you want to pair Fukui with a hot spring, the [Kaga Onsen day trip](/articles/kaga-onsen-day-trip/) is on the same Shinkansen line.
+If you want a quieter temple visit closer to town, the [Teramachi temple district](/articles/teramachi-temple-district-guide/) is a short bus ride from central Kanazawa. For Zen ideas in a modern setting, the [D.T. Suzuki Museum](/articles/dt-suzuki-museum-guide/) is in Kanazawa itself. And if you want to pair Fukui with a hot spring, the [Kaga Onsen day trip](/articles/kaga-onsen-day-trip/) is on the same Shinkansen line. For the sea cliffs on the Fukui coast, see the [Tojinbo day trip](/articles/tojinbo-cliffs-day-trip/).
 
 ## Official links
 
