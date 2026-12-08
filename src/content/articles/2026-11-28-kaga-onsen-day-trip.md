@@ -89,7 +89,7 @@ If you have never been to a Japanese bath, the basic flow is the same everywhere
 4. No swimsuits. Keep your small towel out of the water.
 5. Get out slowly. Hot water and a cold day are a dizzy combination, so drink some water.
 
-Don't expect hotel-style amenities: the Yamashiro page, for example, says Sōyu does not put out toiletries. Bring a small towel, or ask at the counter what they sell. Rules on tattoos are not something I found on the official pages, so if that matters to you, ask before you pay.
+Don't expect hotel-style amenities: the Yamashiro page, for example, says Sōyu does not put out toiletries. Bring a small towel, or ask at the counter what they sell. Rules on tattoos are not something I found on the official pages, so if that matters to you, ask before you pay. For a full step-by-step, see my guide to [public baths (sento) in Kanazawa](/articles/sento-public-baths-kanazawa/).
 
 ## Say it in Japanese
 
