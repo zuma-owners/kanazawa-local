@@ -47,7 +47,7 @@ The bus has a luggage space underneath, but the official page says space is limi
 
 At the village end, I could not find official information about luggage storage on the tourist association's site. So don't count on finding a place to leave a big suitcase there. If you are checking out of your hotel that day, ask the hotel to keep your bag, or put it in a locker at Kanazawa Station before you get on the bus. Then travel with a small daypack.
 
-If you are **moving on to Takayama** instead of coming back, the same route continues there (the official page says about 50 minutes from Shirakawa-go to Takayama). In that case you will have your bags with you, so book a reserved bus and pack as light as you can.
+If you are **moving on to Takayama** instead of coming back, the same route continues there (the official page says about 50 minutes from Shirakawa-go to Takayama). In that case you will have your bags with you, so book a reserved bus and pack as light as you can. My [Takayama day trip guide](/articles/takayama-day-trip/) covers the direct bus, fares and what to see there.
 
 ## What is there to do in Shirakawa-go?
 
