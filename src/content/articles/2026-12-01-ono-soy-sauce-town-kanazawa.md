@@ -27,7 +27,7 @@ Ono and the neighboring district of **Kanaiwa** (金石) were also ports of call
 - **By taxi:** about 15 to 20 minutes from the station. There is a taxi stand at the West Exit. See my [Kanazawa Station guide](/articles/kanazawa-station-guide/) for the layout.
 - **The seasonal shuttle bus:** Kanazawa City has run a "Kanaiwa-Ono loop shuttle" on weekends and holidays in September (the 2024 one ran from September 7 to 29, with a ¥700 day ticket). It is **not a year-round service**, and the city page says the 2024 service has ended. Don't count on it.
 
-If you are new to local buses here, my [bus guide](/articles/kanazawa-bus-guide/) explains how to pay and get off.
+If you are new to local buses here, my [bus guide](/articles/kanazawa-bus-guide/) explains how to pay and get off. Buses toward Kanaiwa and Ono also stop near the [Kanazawa Umimirai Library](/articles/umimirai-library-kanazawa/), so you can combine the two (not on a Wednesday).
 
 ## What is there to see?
 
