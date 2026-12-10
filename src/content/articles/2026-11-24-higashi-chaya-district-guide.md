@@ -94,4 +94,4 @@ The pattern *~te mo ii desu ka?* ("Is it OK if I…?") is one of the most useful
 - Go in the daytime for the teahouse interiors, early for fewer crowds.
 - No eating while walking, and ask before photos.
 
-Thinking of staying nearby for quiet evenings? My [where to stay in Kanazawa](/articles/where-to-stay-kanazawa/) guide covers the Higashi Chaya area. For more sights, browse [Things to Do](/topics/things-to-do/), or start from the [Kanazawa guide](/guide/).
+Thinking of staying nearby for quiet evenings? My [where to stay in Kanazawa](/articles/where-to-stay-kanazawa/) guide covers the Higashi Chaya area. Curious why there's gold leaf on everything here? See my [gold leaf guide](/articles/gold-leaf-kanazawa/), which includes the city's gold leaf museum a short walk away. For more sights, browse [Things to Do](/topics/things-to-do/), or start from the [Kanazawa guide](/guide/).
