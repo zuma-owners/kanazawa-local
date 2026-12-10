@@ -132,4 +132,6 @@ That is the first morning of my [plan for first-time visitors](/articles/kanazaw
 - [Kenrokuen: hours, fees and early entry (Japanese)](https://shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/info.html)
 - [Kenrokuen official site](https://shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/)
 
+A three-minute walk from the Kenrokuen-shita bus stop, you can also try [Kaga Yuzen silk dyeing](/articles/kaga-yuzen-kanazawa/) (closed Wednesdays).
+
 For more places to go, browse [Things to Do](/topics/things-to-do/), or start from the [Kanazawa guide](/guide/).
