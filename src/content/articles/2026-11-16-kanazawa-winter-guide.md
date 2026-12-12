@@ -102,4 +102,4 @@ For more phrases you can use when you get inside and out of the cold, see [how t
 
 Winter is when Kanazawa feels most like itself. Come with dry feet and an appetite, and you will have a very good trip.
 
-Visiting over the holidays? See [what is open and what closes at New Year](/articles/new-year-in-kanazawa/). More seasonal guides are under [Seasons & Events](/topics/seasons/), and everything on the site is collected in the [Kanazawa Guide](/guide/).
+Visiting over the holidays? See [what is open and what closes at New Year](/articles/new-year-in-kanazawa/). Want to ski? Here is [how to do a ski day trip to Hakusan from Kanazawa](/articles/skiing-near-kanazawa/). More seasonal guides are under [Seasons & Events](/topics/seasons/), and everything on the site is collected in the [Kanazawa Guide](/guide/).
