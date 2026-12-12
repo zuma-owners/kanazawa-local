@@ -99,7 +99,7 @@ Yes. The shopping mall inside the station is **Kanazawa Hyakubangai** (金沢百
 | **Rinto** | A separate shopping zone | 10:00–20:00 |
 | **Anto West** (あんと西) | A third, smaller zone | Differs by shop |
 
-Some shops keep their own hours. Anto is where you buy sweets, sake and take-away sushi or bento before a train. Its shops close at 20:00, so don't leave souvenirs for a late departure.
+Some shops keep their own hours. Anto is where you buy sweets, sake and take-away sushi or bento before a train. Its shops close at 20:00, so don't leave souvenirs for a late departure. For what to buy and how tax-free shopping works now, see my [Kanazawa souvenirs guide](/articles/kanazawa-souvenirs-guide/).
 
 ## What is the big wooden gate?
 
