@@ -119,4 +119,4 @@ In winter, add some time for snow. My [winter guide](/articles/kanazawa-winter-g
 - [Katayamazu Onsen tourist association: Sōyu (Japanese)](https://www.katayamazu-spa.or.jp/sightseeing/soyu.php)
 - [IR Ishikawa Railway timetable (Japanese)](https://www.ishikawa-railway.jp/timetable/index.html)
 
-For more day trips and sights, browse [Things to Do](/topics/things-to-do/), or start from the [Kanazawa guide](/guide/).
+If you're interested in ceramics, the area is also the birthplace of Kutani ware: see my guide to [Kutani ware and the Kutani museum in Daishoji](/articles/kutani-ware-guide/). For more day trips and sights, browse [Things to Do](/topics/things-to-do/), or start from the [Kanazawa guide](/guide/).
