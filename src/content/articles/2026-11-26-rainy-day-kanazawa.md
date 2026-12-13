@@ -9,7 +9,7 @@ tags: ["guide", "rain", "museums", "itinerary"]
 
 **Short answer:** A rainy day in Kanazawa doesn't have to be a wasted one. The city's best indoor sights sit within walking distance of each other around the 21st Century Museum: the **21st Century Museum** itself, the **D.T. Suzuki Museum**, the **National Crafts Museum** and the **Ishikawa Prefectural Museum of Art**. Add covered **Omicho Market** for lunch and you have a full day under a roof. Before you plan it, check the day of the week. Several of these museums **close on Mondays**, and the gold leaf museum closes on **Tuesdays**.
 
-Rain is normal here, not bad luck. The Japan Meteorological Agency's 1991–2020 averages for Kanazawa give about **2,400 mm of rain and snow a year**, with **177 days** of at least 1 mm. That is roughly one day in two. Locals even have a saying for it, *bentō wasuretemo, kasa wasureruna*: "forget your lunch if you must, but never forget your umbrella."
+Rain is normal here, not bad luck. The Japan Meteorological Agency's 1991–2020 averages for Kanazawa give about **2,400 mm of rain and snow a year**, with **177 days** of at least 1 mm. That is roughly one day in two. Locals even have a saying for it, *bentō wasuretemo, kasa wasureruna*: "forget your lunch if you must, but never forget your umbrella." For temperatures, snow and the rainy season month by month, see my [Kanazawa weather by month](/articles/kanazawa-weather-by-month/) guide.
 
 *Information checked on each museum's official site (Japanese pages) and the Japan Meteorological Agency's climate data on November 26, 2026. Hours, fees and closed days change, so check the official sites before you go.*
 
