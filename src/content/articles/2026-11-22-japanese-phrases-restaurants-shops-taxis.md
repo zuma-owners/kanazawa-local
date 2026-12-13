@@ -11,7 +11,7 @@ tags: ["guide", "japanese phrases", "shopping", "taxi", "restaurants"]
 
 I'm an English coach in Kanazawa, so I spend my days helping Japanese people speak English. Here it's the other way around. You don't need grammar for any of this. You need short phrases, said clearly, and a phone screen to point at when words run out.
 
-*If you're going to an izakaya, I have a separate guide just for that: [How to Order at an Izakaya](/articles/izakaya-english-kanazawa/). This page covers everything else.*
+*If you're going to an izakaya, I have a separate guide just for that: [How to Order at an Izakaya](/articles/izakaya-english-kanazawa/). This page covers everything else. For words you'll *read* on doors, menus and station screens, see [Japanese Signs in Kanazawa](/articles/japanese-signs-kanazawa/).*
 
 ## Which three words should I learn first?
 
