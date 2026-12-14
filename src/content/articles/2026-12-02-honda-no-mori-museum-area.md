@@ -106,4 +106,6 @@ My [rainy day guide](/articles/rainy-day-kanazawa/) covers the basics of this mu
 - **Museum of Art:** ¥370, open on Mondays, closed December 8–11 and from January 25 to February 10.
 - **High school students and younger are free** at all four.
 
+Right next door is the 1863 Maeda family villa, covered in [Seisonkaku Villa: The Maeda Family's House Next to Kenrokuen](/articles/seisonkaku-villa-guide/).
+
 Official sites: [National Crafts Museum](https://www.momat.go.jp/craft-museum/), [Ishikawa Prefectural History Museum](https://ishikawa-rekihaku.jp/), [Ishikawa Prefectural Museum of Art](https://www.ishibi.pref.ishikawa.jp/). For more sights, browse [Things to Do](/topics/things-to-do/), or start from the [Kanazawa guide](/guide/).
