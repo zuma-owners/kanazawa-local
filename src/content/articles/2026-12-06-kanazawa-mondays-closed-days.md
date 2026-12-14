@@ -22,7 +22,7 @@ These close every Monday:
 | **21st Century Museum** (exhibition zone) | 金沢21世紀美術館 | 10:00–18:00, to 20:00 Fri–Sat | Depends on the exhibition (¥1,200 for the current one) |
 | **D.T. Suzuki Museum** | 鈴木大拙館 | 9:30–17:00 (16:30) | ¥310 |
 | **National Crafts Museum** | 国立工芸館 | 9:30–17:30 (17:00) | ¥1,200 for the current exhibition |
-| **Kanazawa Noh Museum** | 金沢能楽美術館 | 10:00–18:00 (17:30) | ¥310 |
+| **[Kanazawa Noh Museum](/articles/kanazawa-noh-museum-guide/)** | 金沢能楽美術館 | 10:00–18:00 (17:30) | ¥310 |
 | **Nakamura Memorial Museum** (tea ceremony art) | 中村記念美術館 | 9:30–17:00 (16:30) | ¥310 |
 | **Kanazawa Folklore Museum** | 金沢くらしの博物館 | 9:30–17:00 (16:30) | ¥310 |
 
