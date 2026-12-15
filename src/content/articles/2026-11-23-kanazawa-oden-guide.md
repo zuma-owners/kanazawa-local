@@ -52,7 +52,7 @@ At most oden places you sit at a counter facing the pot, or at a table. A few th
 - **You order by the piece.** Start with two or three items, then add more as you go. There's no need to order everything at once, and nobody expects you to.
 - **Prices are often per piece.** Some menus list each item with a price, some only show it on a board, and seasonal items may say *jika*. If you can't find a price, ask (phrase below).
 - **Mustard is on the side.** A small pot of *karashi* (Japanese mustard) is common. It is hot, so use a little.
-- **Drinks come first.** Staff will often ask what you want to drink before anything else. Oden goes well with beer, sake or a cup of green tea. If you'd like help with sake, see my [izakaya ordering guide](/articles/izakaya-english-kanazawa/).
+- **Drinks come first.** Staff will often ask what you want to drink before anything else. Oden goes well with beer, sake or a cup of green tea. If you'd like help with sake, see my [izakaya ordering guide](/articles/izakaya-english-kanazawa/) and [how to order sake in Kanazawa](/articles/sake-in-kanazawa/).
 - **Some places end early.** The official tourism site notes that some oden restaurants close when their ingredients sell out, and popular ones can have a line on weekends. Going a little earlier in the evening helps.
 - **Rice at the end.** Some older oden restaurants also serve *chameshi*, a lightly seasoned rice, which is a nice way to finish.
 
