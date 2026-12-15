@@ -52,7 +52,7 @@ The **Maeda Tosanokami Family Museum** shows documents and objects from the Maed
 
 Yes, and it is free. Kanazawa's volunteer guides, called *Maido-san* (まいどさん), are stationed at the Nagamachi rest house. According to the tourism association's Japanese pages, small groups can ask on the spot without a reservation, and a walk takes roughly 30 to 60 minutes. Groups of ten or more should arrange it in advance.
 
-The pages I checked do not say which languages are available, so do not count on an English tour. If you speak a little Japanese, or just want someone to point out what you would otherwise walk past, it is worth asking.
+The pages I checked do not say which languages are available, so do not count on an English tour. If you speak a little Japanese, or just want someone to point out what you would otherwise walk past, it is worth asking. For a guaranteed English-speaking guide, see [Free Guided Tours in Kanazawa](/articles/kanazawa-free-volunteer-guides/).
 
 ## What are the straw mats on the walls in winter?
 
