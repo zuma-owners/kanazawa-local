@@ -39,7 +39,7 @@ What to know before you go:
 
 - **Look up.** A lot of bars are not at street level. Each floor of a building may hold a different place, and the signs are listed on a board by the entrance or the elevator.
 - **It's busiest on Friday and Saturday nights.** Weeknights are calmer and often easier for walking into a small place without a reservation.
-- **Not every bar is set up for visitors.** Some small bars are regulars-only in practice, or charge a seat fee. That is normal in Japan and not aimed at foreigners. If you're unsure, a polite question at the door is fine: *Daijoubu desu ka?* ("Is it OK?").
+- **Not every bar is set up for visitors.** Some small bars are regulars-only in practice, or charge a seat fee. That is normal in Japan and not aimed at foreigners. If you're unsure, a polite question at the door is fine: *Daijoubu desu ka?* ("Is it OK?"). My [bar etiquette guide](/articles/bar-etiquette-japan-kanazawa/) explains seat charges, snack bars and the signs to look for.
 
 Katamachi is also where you will find late-night food after the bars, which is part of the fun.
 
