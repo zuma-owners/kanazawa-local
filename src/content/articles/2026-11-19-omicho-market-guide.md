@@ -48,7 +48,7 @@ So my suggestion is simple: make it a late breakfast or an early lunch. If you a
 
 I don't name restaurants in guides like this one. I only recommend places I have visited and that have agreed to be featured. But these are the things to look for:
 
-- **Kaisendon (海鮮丼):** a bowl of rice topped with raw fish and seafood. This is the classic Omicho meal. Many restaurants show photos and prices outside, so you can compare before you sit down.
+- **Kaisendon (海鮮丼):** a bowl of rice topped with raw fish and seafood. This is the classic Omicho meal. Many restaurants show photos and prices outside, so you can compare before you sit down. (Prefer sushi? See [how sushi works in Kanazawa](/articles/sushi-in-kanazawa/).)
 - **Grilled seafood from the stalls:** Ishikawa Travel notes that some shops grill oysters, squid, crab and shrimp right at the counter for shoppers to try.
 - **Crab, in season:** whole boiled crabs for sale, and crab on restaurant menus.
 - **Fruit:** Ishikawa's famous Ruby Roman grapes are on the market's own seasonal list for September and October.
