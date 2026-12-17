@@ -103,7 +103,7 @@ Almost anywhere that serves food in the evening. Izakaya, oden restaurants and s
 
 Want to take a bottle home? Sake makes a great souvenir, but it counts as a liquid at airport security, so pack it in checked luggage if you're flying. My [souvenir guide](/articles/kanazawa-souvenirs-guide/) explains where to shop and how tax-free works now.
 
-For more food and drink, see [Kanazawa oden](/articles/kanazawa-oden-guide/) and the [izakaya ordering guide](/articles/izakaya-english-kanazawa/), browse everything in [Eat & Drink](/topics/eat-drink/), or start from the [Kanazawa guide](/guide/).
+For more food and drink, see [Kanazawa oden](/articles/kanazawa-oden-guide/), the [izakaya ordering guide](/articles/izakaya-english-kanazawa/) and the [drinks menu guide](/articles/japanese-drinks-menu-guide/) for highballs, sours and shochu, browse everything in [Eat & Drink](/topics/eat-drink/), or start from the [Kanazawa guide](/guide/).
 
 ## Sources
 
