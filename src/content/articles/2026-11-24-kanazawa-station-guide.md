@@ -62,7 +62,7 @@ The tourism association also lists two reservation services: **ecbo cloak**, at 
 It is inside the station, and it is the best first stop if anything about your trip is unclear.
 
 - **Hours:** 8:30–20:00, every day of the year. English-language help from the volunteer guide service runs 8:30–19:00.
-- **What you can get:** city maps and leaflets in several languages, advice on sights, transport, hotels and restaurants, and directions for onward trips to places like Shirakawa-go, Takayama, Noto and Kaga.
+- **What you can get:** city maps and leaflets in several languages, advice on sights, transport, hotels and restaurants, and directions for onward trips to places like Shirakawa-go, Takayama, Noto and Kaga. (For Noto, see [visiting the Noto Peninsula from Kanazawa now](/articles/visiting-noto-from-kanazawa/).)
 - **What you can buy or arrange:** the **1-day bus pass** and the same-day luggage delivery.
 
 ## Where do the buses and taxis leave from?
