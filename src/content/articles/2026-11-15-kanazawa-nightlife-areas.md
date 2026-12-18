@@ -41,7 +41,7 @@ What to know before you go:
 - **It's busiest on Friday and Saturday nights.** Weeknights are calmer and often easier for walking into a small place without a reservation.
 - **Not every bar is set up for visitors.** Some small bars are regulars-only in practice, or charge a seat fee. That is normal in Japan and not aimed at foreigners. If you're unsure, a polite question at the door is fine: *Daijoubu desu ka?* ("Is it OK?"). My [bar etiquette guide](/articles/bar-etiquette-japan-kanazawa/) explains seat charges, snack bars and the signs to look for.
 
-Katamachi is also where you will find late-night food after the bars, which is part of the fun.
+Katamachi is also where you will find late-night food after the bars, which is part of the fun (see [late-night food in Kanazawa](/articles/late-night-food-kanazawa/)).
 
 ## Kiguramachi (木倉町)
 
