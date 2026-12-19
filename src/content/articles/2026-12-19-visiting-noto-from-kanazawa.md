@@ -54,7 +54,7 @@ The west coast is gentler and has the biggest names, and the prefecture's model 
 - **Ganmon** and the cliffs of the Noto Kongō coast.
 - **Sōjiji Soin** (總持寺祖院), a historic Zen temple. Part of it (the corridors) is still closed, with repairs expected to finish in **spring 2034**.
 
-The guide notes that convenience stores and gas stations are few, so fill up in Kanazawa first.
+The guide notes that convenience stores and gas stations are few, so fill up in Kanazawa first. For hours, prices and how to check the beach road on the day, see my [Hakui and Chirihama day-trip guide](/articles/hakui-chirihama-day-trip/).
 
 ## Can I visit Wajima and Suzu (Oku-Noto)?
 
