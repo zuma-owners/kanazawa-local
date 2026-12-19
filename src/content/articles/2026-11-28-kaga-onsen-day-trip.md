@@ -7,7 +7,7 @@ category: things-to-do
 tags: ["guide", "day trip", "onsen", "kaga"]
 ---
 
-**Short answer:** Yes, you can do it in a day. Take the Hokuriku Shinkansen from Kanazawa to **Kaga-Onsen Station** (the train I checked took **19 minutes**), then ride the **CANBUS** loop bus to the hot-spring towns. Each town has a public bath, called a *sōyu*, where a bath costs **¥500** for an adult. You don't need to stay at a ryokan to soak.
+**Short answer:** Yes, you can do it in a day. Take the Hokuriku Shinkansen from Kanazawa to **Kaga-Onsen Station** (the train I checked took **19 minutes**), then ride the **CANBUS** loop bus to the hot-spring towns. Each town has a public bath, called a *sōyu*, where a bath costs **¥500** for an adult. You don't need to stay at a ryokan to soak. (If you do stay overnight, my [ryokan guide](/articles/ryokan-stay-guide/) explains how a night at an inn works.)
 
 Kaga Onsen is the name for a group of hot-spring towns in Kaga City, south of Kanazawa. The three you can reach most easily are **Yamanaka**, **Yamashiro** and **Katayamazu**. Each feels different, and you probably have time for one or two in a day, not all three.
 
