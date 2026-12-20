@@ -77,7 +77,7 @@ Katayamazu is on the sea loop of the CANBUS, while Yamanaka is on the mountain l
 
 ## Is there anything else on the way?
 
-**Natadera** (那谷寺), a temple set among rocks and trees, is one of the places the CANBUS serves (check which loop on the timetable). It is in Komatsu City, not Kaga. The Kaga tourism site (tabimati.net) lists the hours as **9:15 to 16:00** and admission at **¥1,000** for junior high school students and older. I could not open the temple's own website when I checked, so confirm the hours before you go.
+**Natadera** (那谷寺), a temple set among rocks and trees, is one of the places the CANBUS serves (check which loop on the timetable). It is in Komatsu City, not Kaga. The Kaga tourism site (tabimati.net) lists the hours as **9:15 to 16:00** and admission at **¥1,000** for junior high school students and older. I could not open the temple's own website when I checked, so confirm the hours before you go. (Update: see my [Natadera guide](/articles/natadera-temple-guide/) for the bus times, the winter closures and New Year hours.)
 
 ## How does a public bath work?
 
