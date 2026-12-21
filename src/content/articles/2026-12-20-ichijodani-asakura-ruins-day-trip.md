@@ -98,7 +98,7 @@ The museum alone takes about an hour if you read the displays. The restored stre
 3. Start at the **museum** near Ichijodani Station to get the background, then walk up the valley to the **restored street** and the garden ruins.
 4. Head back to Fukui in the afternoon, and be back in Kanazawa for dinner.
 
-On the same trip you could add [Eiheiji Temple](/articles/eiheiji-day-trip/), which also starts from Fukui Station, but doing both in one winter day is tight. For families, the [Fukui Dinosaur Museum](/articles/fukui-dinosaur-museum-day-trip/) is the other big Fukui day trip. For what is open in Kanazawa over the holidays, see [New Year in Kanazawa](/articles/new-year-in-kanazawa/).
+On the same trip you could add [Eiheiji Temple](/articles/eiheiji-day-trip/), which also starts from Fukui Station, but doing both in one winter day is tight. If you have time left in Fukui City itself, the [castle ruins and Yokokan Garden](/articles/fukui-city-half-day/) are a short walk from the station. For families, the [Fukui Dinosaur Museum](/articles/fukui-dinosaur-museum-day-trip/) is the other big Fukui day trip. For what is open in Kanazawa over the holidays, see [New Year in Kanazawa](/articles/new-year-in-kanazawa/).
 
 ## Official links
 
