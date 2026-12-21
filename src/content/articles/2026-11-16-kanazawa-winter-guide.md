@@ -28,7 +28,7 @@ Check the forecast in the days before you go. If heavy snow is coming, trains an
 
 Think "waterproof" first and "warm" second.
 
-- **Shoes:** The single most useful thing you can bring. Waterproof shoes or boots with a grippy sole. Canvas sneakers will be soaked within an hour on a slushy day. Stone paving, wooden thresholds and the slopes around the old districts can be slippery.
+- **Shoes:** The single most useful thing you can bring. Waterproof shoes or boots with a grippy sole. Canvas sneakers will be soaked within an hour on a slushy day. Stone paving, wooden thresholds and the slopes around the old districts can be slippery. (If you do get hurt, see [who to call if you're sick or injured in Kanazawa](/articles/sick-or-injured-in-kanazawa/).)
 - **Coat:** A warm coat that can handle rain, or a warm layer under a waterproof shell. A hood helps.
 - **Layers:** Trains, shops, museums and restaurants are heated, sometimes very well. Layers you can take off inside are more comfortable than one huge sweater.
 - **Umbrella:** Bring a compact one, or buy a cheap clear plastic umbrella at any convenience store when you arrive. Many shops and restaurants have an umbrella stand or plastic sleeves at the entrance for wet umbrellas. Use them.
