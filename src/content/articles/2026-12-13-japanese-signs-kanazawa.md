@@ -118,6 +118,8 @@ These are the signs hanging on doors and noren curtains around Omicho, Higashi C
 | 使用中 / 空き | shiyō-chū / aki | Occupied / Vacant |
 | 禁煙 / 喫煙所 | kin'en / kitsuen-jo | No smoking / Smoking area |
 
+Street smoking is banned in much of the center. See [Smoking in Kanazawa](/articles/smoking-in-kanazawa/) for the zones and the fine.
+
 The kanji for men (男) and women (女) are worth memorizing on their own. Some older places use only the kanji, or only the colors.
 
 ## Snow and weather warnings
