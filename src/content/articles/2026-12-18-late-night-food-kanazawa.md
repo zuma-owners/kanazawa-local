@@ -74,7 +74,7 @@ This is the part visitors forget. Kanazawa's buses stop running at night, well b
 After that, you have two choices:
 
 - **Walk.** If you're staying downtown (Korinbo, Katamachi, near Omicho), walking back is often easiest. Check the route on your map app first, especially in winter, when sidewalks can be icy. See [Kanazawa in Winter](/articles/kanazawa-winter-guide/) for footwear.
-- **Taxi.** Taxis wait along the main streets near Katamachi and Korinbo, and you can raise your hand to stop one. Since May 25, 2026, the official fare rules for the Ishikawa area set the starting fare for a regular taxi at up to ¥700 for the first 1.22 km (the Hokuriku-Shin'etsu District Transport Bureau's notice, in Japanese). Late-night rides cost more than daytime ones. Show the driver your hotel's name in Japanese on your phone. It's faster than spelling it out.
+- **Taxi.** Taxis wait along the main streets near Katamachi and Korinbo, and you can raise your hand to stop one. Since May 25, 2026, the official fare rules for the Ishikawa area set the starting fare for a regular taxi at up to ¥700 for the first 1.22 km (the Hokuriku-Shin'etsu District Transport Bureau's notice, in Japanese). From 10 p.m. to 5 a.m. fares are 20 percent higher. My [Kanazawa taxi guide](/articles/kanazawa-taxi-guide/) has typical fares and the apps that work here. Show the driver your hotel's name in Japanese on your phone. It's faster than spelling it out.
 
 The taxi doors open and close automatically, so don't pull or push them.
 
