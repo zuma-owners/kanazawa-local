@@ -77,7 +77,7 @@ It is inside the station, and it is the best first stop if anything about your t
 
 - The **highway bus to Shirakawa-go** and the **Komatsu Airport limousine bus** use this side. See my [Shirakawa-go guide](/articles/shirakawa-go-day-trip/) and [how to get to Kanazawa](/articles/getting-to-kanazawa/).
 - The Hokutetsu bus centre at the West Exit bus terminal also sells the 1-day pass.
-- There is a second taxi stand here, better for the port and the cruise terminal.
+- There is a second taxi stand here, better for the port and the cruise terminal. Arriving by ship? See my [cruise port guide](/articles/kanazawa-cruise-port-guide/).
 
 ## Where can I get cash?
 
