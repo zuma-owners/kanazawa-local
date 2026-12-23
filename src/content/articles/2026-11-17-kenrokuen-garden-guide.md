@@ -86,7 +86,7 @@ If mornings are not for you, aim for **late afternoon**, an hour or two before c
 The official site lists four ticket gates for Kenrokuen: **Katsurazaka** (桂坂), **Renchimon** (蓮池門), **Kodatsuno** (小立野) and **Zuishinzaka** (随身坂).
 
 - **Katsurazaka** is the one most first-time visitors use, opposite the Ishikawa Gate of Kanazawa Castle Park. If you want to see the castle park too, this makes it easy to walk between them.
-- **Kodatsuno** is flat, and it is where you can borrow a wheelchair.
+- **Kodatsuno** is flat, so it is the best gate for wheelchairs. All four gates lend them for free; see my [accessibility guide](/articles/kanazawa-wheelchair-accessible-guide/).
 - For free early entry, use **Renchimon** or **Zuishinzaka**.
 
 Your map app will show all of them. Type the gate name with "Kenrokuen" to get directions to the right one.
