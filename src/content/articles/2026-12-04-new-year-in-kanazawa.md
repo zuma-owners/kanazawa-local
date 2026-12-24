@@ -3,15 +3,16 @@ title: "New Year in Kanazawa: What Is Open and What Closes"
 subtitle: "Kenrokuen goes free, most museums shut, the market takes a break and the shrines fill up. Here is how the holidays change a trip, and what is confirmed so far for 2026–27."
 description: "Visiting Kanazawa over New Year? What usually opens and closes from Dec 29 to Jan 3: free Kenrokuen, museum closures, Omicho Market, shrines and trains."
 pubDate: 2026-12-04
+updatedDate: 2026-12-24
 category: seasons
 tags: ["guide", "new year", "winter", "seasonal"]
 ---
 
-**Short answer:** Kanazawa doesn't shut down over New Year, but it changes shape. Most museums close from around **December 29 to January 3**, **Omicho Market** takes several days off, and many small shops and restaurants close for a few days. On the other hand, **Kenrokuen garden** has usually been **free from December 31 to January 3**, the shrines are at their busiest, and trains are packed. Plan your sightseeing around the outdoor sights and save the museums for before December 28 or after January 4.
+**Short answer:** Kanazawa doesn't shut down over New Year, but it changes shape. Most museums close from around **December 29 to January 3**, **Omicho Market** takes several days off, and many small shops and restaurants close for a few days. On the other hand, **Kenrokuen garden** is **free from December 31 to January 3**, the shrines are at their busiest, and trains are packed. Plan your sightseeing around the outdoor sights and save the museums for before December 28 or after January 4.
 
 New Year (*shōgatsu*, お正月) is Japan's biggest family holiday. For locals it means going home, eating special food and visiting a shrine, not going out. That is why a city full of visitors can suddenly have closed shutters.
 
-*Information checked on Ishikawa Prefecture's press releases, the official sites of the museums and shrines below, the Omicho Market pamphlet and Kanazawa City's facility notices on December 4, 2026. Several of these are only in Japanese. **The official 2026–27 New Year schedules for Kenrokuen and Kanazawa Castle Park were not out yet** when I checked; the prefecture announced last winter's schedule in early December. Where I describe last winter, I say so. Check again before you go.*
+*Information checked on Ishikawa Prefecture's press releases, the official sites of the museums and shrines below, the Omicho Market pamphlet and Kanazawa City's facility notices on December 4, 2026. Several of these are only in Japanese. **Updated December 24, 2026:** the prefecture has now published the 2026–27 New Year schedule for Kenrokuen and Kanazawa Castle Park, and the dates below come from [that notice (Japanese, PDF)](https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/_wp/wp-content/uploads/2026/12/61d9901d1a568cd83e68c15229500a75.pdf). Check again before you go.*
 
 ## Which days are "New Year" in Japan?
 
@@ -24,15 +25,15 @@ If you are booking a trip, the simple rule is:
 
 ## Is Kenrokuen open over New Year?
 
-Yes, and it has usually been free. Ishikawa Prefecture's announcement for last winter (2025–26) set **free entry from December 31 to January 3**, 8:00 to 17:00. The same release also described an **all-night opening from December 31 into January 1**, with two of the gates (Sakuragaoka and Kamisaka) closed during that time. The year before (2024–25), the dates were the same.
+Yes, and it's free. Ishikawa Prefecture's notice for this winter (2026–27) sets **free entry from December 31 to January 3**, 8:00 to 17:00. The garden also stays **open all night from December 31 into January 1**. Only the paths are lit, and two of the gates (Sakuragaoka and Kamisaka) are closed during that time.
 
-So if the pattern holds, New Year is the one time you can walk into Kenrokuen without a ticket at normal hours. I'll update this page when the prefecture announces the 2026–27 dates. For tickets, gates and the free early-morning entry the rest of the year, see my [Kenrokuen guide](/articles/kenrokuen-garden-guide/).
+So on these four days you can walk in without a ticket at normal hours. For tickets, gates and the free early-morning entry the rest of the year, see my [Kenrokuen guide](/articles/kenrokuen-garden-guide/).
 
-One thing inside the garden does close: the **Shigure-tei** teahouse is closed from December 29 to January 3.
+One thing inside the garden does close: the **Shigure-tei** teahouse is closed from December 29 to January 3. It reopens on January 4 with the first tea of the year. My [matcha and wagashi guide](/articles/matcha-wagashi-kanazawa/) has the details.
 
 ## What about Kanazawa Castle Park?
 
-The castle park itself stays open. Last winter, the prefecture also ran a **night opening from December 27 to January 3**, from sunset to 21:00. The **Gyokusen-an** tea room in Gyokusen-inmaru Garden closed from December 29 to January 3. Again, these are last winter's dates; the 2026–27 notice should come out in December. More on the park in my [castle park guide](/articles/kanazawa-castle-park-guide/).
+The castle park stays open, 8:00 to 17:00. This winter there is also a **night opening from December 29 to January 2**, from sunset to 21:00, with the towers, the Kahoku Gate and Gyokusen-inmaru Garden lit up. On December 31 it stays open all night into January 1. The rebuilt towers and gates open every day through the holidays, 9:00 to 16:30 (last entry 16:00). The **Gyokusen-an** tea room is closed from December 29 to January 3. More on the park in my [castle park guide](/articles/kanazawa-castle-park-guide/).
 
 ## Are the museums open?
 
@@ -91,7 +92,7 @@ The first one is a nice one to use with your hotel staff or a shopkeeper in the 
 
 - **December 27–28:** do the museums and Omicho Market while everything is open.
 - **December 31:** a quiet day. Shops may close early. Some people head to a shrine around midnight.
-- **January 1:** Kenrokuen (if free entry is confirmed again) and a shrine visit. Expect many closed shutters downtown.
+- **January 1:** Kenrokuen, which is free, and a shrine visit. Expect many closed shutters downtown.
 - **January 2–3:** the 21st Century Museum reopens; Kenrokuen and the castle park are good outdoor options.
 - **January 4–5:** shops and the market come back.
 

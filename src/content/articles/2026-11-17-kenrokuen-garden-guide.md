@@ -103,7 +103,7 @@ You can see the main garden in about an hour. A few things to look for:
 
 - **Kasumigaike pond**, the largest pond in the garden, and the **Kotoji stone lantern** with its two legs of different lengths. This is the classic photo.
 - **The pine trees**, especially in winter with their rope supports.
-- **Shigure-tei** (時雨亭), a teahouse inside the garden where you can sit down for tea. It is open 9:00 to 16:30 (last entry 16:00), with no entry from 12:00 to 13:00. Matcha with a seasonal sweet is ¥1,000; sencha green tea with a sweet is ¥500. It closes from December 29 to January 3.
+- **Shigure-tei** (時雨亭), a teahouse inside the garden where you can sit down for tea. It is open 9:00 to 16:30 (last entry 16:00), with no entry from 12:00 to 13:00. Matcha with a seasonal sweet is ¥1,000; sencha green tea with a sweet is ¥500. It closes from December 29 to January 3. To compare it with other tea rooms nearby, see my [matcha and wagashi guide](/articles/matcha-wagashi-kanazawa/).
 
 The name *Kenrokuen* means something like "garden that combines six qualities." You don't need to know the six to enjoy it. Just walk slowly.
 
