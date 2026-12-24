@@ -15,7 +15,7 @@ Hakui (羽咋) is a small city on the coast north of Kanazawa, and the city says
 
 ## Should I go by car or by train?
 
-**By car, if you can.** The three main sights are spread out, and the beach drive is the whole point of Chirihama.
+**By car, if you can.** The three main sights are spread out, and the beach drive is the whole point of Chirihama. My [guide to renting a car in Kanazawa](/articles/renting-a-car-kanazawa/) covers licenses, winter tires and ETC cards.
 
 - **By car:** Head north from Kanazawa on the **Noto Satoyama Kaido** (のと里山海道) road. Hakui City says that when the beach road is fully open, you enter it from the **Imahama IC** (今浜IC) exit on the Kanazawa side. Keta Taisha says it is about 5 minutes from the **Yanaida IC** (柳田IC).
 - **By train:** The JR Nanao Line runs from Kanazawa to **Hakui Station** (羽咋駅). Hakui City's own access page recommends this route for visitors coming by Shinkansen. A route app will show you the next train and how long it takes. From Hakui Station, Keta Taisha is about 10 minutes by car. Hakui City lists two local taxi companies, so a taxi from the station is the simplest option if you don't drive.
