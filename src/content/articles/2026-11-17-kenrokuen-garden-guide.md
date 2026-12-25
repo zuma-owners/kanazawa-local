@@ -95,7 +95,7 @@ Your map app will show all of them. Type the gate name with "Kenrokuen" to get d
 
 By bus from Kanazawa Station, get off at **Kenrokuen-shita / Kanazawa Castle** (兼六園下・金沢城). Both directions of the Loop Bus stop there. My [guide to Kanazawa buses](/articles/kanazawa-bus-guide/) shows which bus to take and how to pay.
 
-For early entry, note that the Loop Bus doesn't start until 8:30. If you are staying near the station, a taxi is the easiest way to arrive by 7:00. From downtown Korinbo, it is within walking distance; a map app will give you the time from your hotel.
+For early entry, note that the Loop Bus doesn't start until 8:30. If you are staying near the station, take a taxi or one of the regular city buses that leave before 7:00; the times are in my [early-morning guide](/articles/kanazawa-early-morning/). From downtown Korinbo, it is within walking distance; a map app will give you the time from your hotel.
 
 ## What to see inside
 
