@@ -3,6 +3,7 @@ title: "Nagamachi Samurai District: What to See, What Is Free and How Long It Ta
 subtitle: "The streets are free, one house charges admission, and from early December the earthen walls put on their straw winter coats."
 description: "A local guide to Kanazawa's Nagamachi samurai district: the Nomura house, free museums, prices, hours, winter straw mats and how to get there."
 pubDate: 2026-11-25
+updatedDate: 2026-12-26
 category: things-to-do
 tags: ["guide", "sightseeing", "samurai", "first time"]
 ---
@@ -29,8 +30,8 @@ Here are the places open to visitors, all within a few minutes' walk of each oth
 | **Ashigaru Museum** (足軽資料館) | Free | 9:30–17:00 | Open every day |
 | **Takada family house remains** (旧加賀藩士高田家跡) | Free | 9:30–17:00 | Open every day |
 | **Nagamachi rest house** (長町武家屋敷休憩館) | Free | 9:00–17:00 (9:30–17:00 from Dec 1 to Mar 15) | Open every day |
-| **Maeda Tosanokami Family Museum** (前田土佐守家資料館) | Adults ¥310, high school and under free | 9:30–17:00 (last entry 16:30) | Mondays (next weekday if Monday is a holiday), New Year holidays, exhibit changes |
-| **Shinise Memorial Hall** (老舗記念館) | Adults ¥100, high school and under free | 9:30–17:00 (last entry 16:30) | Same as above |
+| **Maeda Tosanokami Family Museum** (前田土佐守家資料館) | Adults ¥310, high school and under free | 9:30–17:00 (last entry 16:30) | **Closed for renovation until late April 2027.** Normally Mondays (next weekday if Monday is a holiday), New Year holidays, exhibit changes |
+| **Shinise Memorial Hall** (老舗記念館) | Adults ¥100, high school and under free | 9:30–17:00 (last entry 16:30) | Mondays (next weekday if Monday is a holiday), New Year holidays, exhibit changes |
 
 ### The Nomura house
 
@@ -46,7 +47,7 @@ This is the main sight, and the only one where you see a full samurai-class hous
 
 ### Two small museums
 
-The **Maeda Tosanokami Family Museum** shows documents and objects from the Maeda Tosanokami family, one of the domain's high-ranking samurai families, and the **Shinise Memorial Hall** nearby is an old pharmacy building with its shopfront recreated. Both are small, and both close on Mondays.
+The **Maeda Tosanokami Family Museum** shows documents and objects from the Maeda Tosanokami family, one of the domain's high-ranking samurai families, and the **Shinise Memorial Hall** nearby is an old pharmacy building with its shopfront recreated. Both are small, and both close on Mondays. The Maeda museum's own site says it is closed for renovation from December 21, 2026 and expects to reopen at the end of April 2027.
 
 ## Can I get a guide?
 
@@ -90,7 +91,7 @@ For one ticket, say *ichi-mai* (ee-chee-my). For three, *san-mai*.
 
 - The streets are **free**. Allow about an hour, more if you go inside.
 - **Nomura house:** ¥550 for adults now, ¥750 from April 1, 2027.
-- **Free:** the Ashigaru Museum, the Takada house remains and the rest house.
+- **Free:** the Ashigaru Museum, the Takada house remains and the rest house. For more, see [free things to do in Kanazawa](/articles/free-things-to-do-kanazawa/).
 - People live here. Only go through gates that are clearly open to visitors.
 - Winter visitors: look for the straw mats on the walls from early December.
 
