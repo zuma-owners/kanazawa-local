@@ -125,7 +125,7 @@ The gate is lit from sunset until midnight. Every hour, on the hour, it glows fo
 3. Get cash and a 1-day bus pass if you need them.
 4. Walk out through the wooden gate to the Loop Bus at platform 7.
 
-For what to do next, see my [first-timer's itinerary](/articles/kanazawa-first-time-itinerary/), browse [Plan Your Trip](/topics/plan/) or start from the [Kanazawa guide](/guide/).
+For what to do next, see my [half-day plans](/articles/half-day-in-kanazawa/) if you are between trains, or my [first-timer's itinerary](/articles/kanazawa-first-time-itinerary/), browse [Plan Your Trip](/topics/plan/) or start from the [Kanazawa guide](/guide/).
 
 ## Official links
 

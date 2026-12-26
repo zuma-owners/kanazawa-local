@@ -9,7 +9,7 @@ tags: ["guide", "itinerary", "first time"]
 
 Most people give Kanazawa one day. They arrive on the Shinkansen in the morning, walk around Kenrokuen garden, take a photo in the old teahouse district, and leave in the evening for Kyoto or Tokyo.
 
-You can do that, and it is a good day. But Kanazawa is a city that rewards an extra night. The main sights are close together, the food is a big part of the trip, and the evenings are a side of the city day-trippers never see.
+You can do that, and it is a good day. (Only have a few hours between trains? See my [half-day plans](/articles/half-day-in-kanazawa/).) But Kanazawa is a city that rewards an extra night. The main sights are close together, the food is a big part of the trip, and the evenings are a side of the city day-trippers never see.
 
 I teach English just outside Kanazawa, and this is the plan I would give a friend visiting for the first time. Pick the version that matches the time you have.
 
