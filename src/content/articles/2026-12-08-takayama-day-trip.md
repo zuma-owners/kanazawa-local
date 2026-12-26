@@ -3,11 +3,12 @@ title: "Takayama Day Trip from Kanazawa: Buses, Booking and How Long to Stay"
 subtitle: "How the highway bus to Takayama works, which buses skip Shirakawa-go, what it costs from December 2026, and whether one day is really enough."
 description: "How to visit Takayama from Kanazawa: the Nohi Bus highway bus, reservations, the ¥4,400 fare, the train option via Toyama, and what fits into one day."
 pubDate: 2026-12-08
+updatedDate: 2026-12-26
 category: things-to-do
 tags: ["guide", "day trip", "gifu", "bus", "old town"]
 ---
 
-**Short answer:** Yes, you can see Takayama in a day from Kanazawa, but it is a long day. The highway bus from the **West Exit of Kanazawa Station** takes **about 2 hours** on the direct run and **about 2 hours 15 minutes** on the runs that stop at Shirakawa-go. The fare is **¥4,400 one way** from December 1, 2026. Most buses need a reservation, and bookings open **one month ahead**.
+**Short answer:** Yes, you can see Takayama in a day from Kanazawa, but it is a long day. The highway bus from the **West Exit of Kanazawa Station** takes **about 2 hours** on the direct run and **about 2 hours 15 minutes** on the runs that stop at Shirakawa-go. The fare is **¥4,400 one way** from December 1, 2026. Every bus between Kanazawa and Takayama needs a reservation, and bookings open **one month ahead**.
 
 Takayama (高山) is a mountain town in Gifu Prefecture, famous for its old merchant streets, morning markets, sake breweries and the Edo-period government office, Takayama Jinya. Many travellers do Kanazawa, Shirakawa-go and Takayama as one trip. This guide is for people who want to go there and back from Kanazawa, or who want to use the bus to move on to Takayama with their bags.
 
@@ -29,7 +30,7 @@ I am not listing the departure times here because they change with each revision
 
 ### Do I need to book?
 
-Mostly, yes. On the timetable, reserved buses are marked **予約制** (*yoyaku-sei*, "reservation required"; "R" on the English page). On the timetable from December 1, 2026, **every bus from Takayama back to Kanazawa** is marked reserved, and so are most buses in the other direction. A few morning and early-afternoon buses from Kanazawa take no reservations.
+Yes. On the timetable, reserved buses are marked **予約制** (*yoyaku-sei*, "reservation required"; "R" on the English page). On the timetable from December 1, 2026, **every bus between Kanazawa and Takayama, in both directions,** is marked reserved. The buses that take no reservations only run between Takayama and Shirakawa-go.
 
 - **Reservations open one month before** the travel date. This is written on the Japanese page; I did not see it on the English one.
 - **Online:** the English page links to Japan Bus Online for reserved buses.
@@ -65,7 +66,7 @@ With about two hours of travel each way, you will have roughly five to six hours
 
 ## Is a day trip a good idea, or should I stay?
 
-Honestly, it depends on what you want. If Takayama is your only goal, a day trip is fine: book the bus both ways and walk the centre. If you also want Shirakawa-go, one day for both is a lot of bus time. Many travellers instead go **Kanazawa → Shirakawa-go → Takayama** with their luggage and sleep in Takayama. My [Shirakawa-go guide](/articles/shirakawa-go-day-trip/) covers the bus and the luggage problem, and the [Gokayama guide](/articles/gokayama-day-trip/) is a quieter village option.
+Honestly, it depends on what you want. If Takayama is your only goal, a day trip is fine: book the bus both ways and walk the centre. If you also want Shirakawa-go, one day for both is a lot of bus time. Many travellers instead go **Kanazawa → Shirakawa-go → Takayama** with their luggage and sleep in Takayama. I wrote a separate guide to [that one-way route](/articles/kanazawa-shirakawago-takayama-route/), with bus times and luggage storage. My [Shirakawa-go guide](/articles/shirakawa-go-day-trip/) covers the bus and the luggage problem, and the [Gokayama guide](/articles/gokayama-day-trip/) is a quieter village option.
 
 In winter, the snow makes the old town beautiful, but the road is the weak point. Read my [Kanazawa winter guide](/articles/kanazawa-winter-guide/) for shoes and clothes, and keep your evening plans loose.
 

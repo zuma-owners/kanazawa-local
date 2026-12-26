@@ -3,11 +3,12 @@ title: "Shirakawa-go Day Trip from Kanazawa: Buses, Booking and Luggage"
 subtitle: "Which bus to take, when you need a reservation, what to do with your suitcase, and the winter light-up rules most visitors find out too late."
 description: "How to do a Shirakawa-go day trip from Kanazawa by bus: where it leaves, booking, travel time, fares, luggage, the viewpoint and the winter light-up rules."
 pubDate: 2026-11-18
+updatedDate: 2026-12-26
 category: things-to-do
 tags: ["guide", "shirakawa-go", "day trip", "bus"]
 ---
 
-**Short answer:** Take the highway bus from the **West Exit of Kanazawa Station**. It takes about **1 hour 15 to 1 hour 25 minutes** and costs **¥2,900 one way from December 1, 2026** (¥2,800 until November 30). Some buses need a reservation, some don't, and bookings open one month ahead. Leave your suitcase in Kanazawa.
+**Short answer:** Take the highway bus from the **West Exit of Kanazawa Station**. It takes about **1 hour 15 to 1 hour 25 minutes** and costs **¥2,900 one way from December 1, 2026** (¥2,800 until November 30). Every bus from Kanazawa needs a reservation on the current timetable, and bookings open one month ahead. Leave your suitcase in Kanazawa.
 
 Shirakawa-go is the most popular day trip from Kanazawa, and it is easy to do on your own. The thatched farmhouses are real, and the village is small enough to see in a few hours. What catches people out is not the village itself but the logistics: the bus sells out on busy days, big suitcases are a problem, and the winter light-up evenings work very differently from a normal day.
 
@@ -26,14 +27,14 @@ There are several departures a day in each direction. **The timetable and fares 
 
 ## Do I need to book the bus?
 
-Sometimes. On the official timetable, some buses are marked **予約制** (*yoyaku-sei*, "reservation required"). Others take no reservations: you just get on.
+Yes. On the timetable in force since December 1, 2026, **every bus between Kanazawa and Shirakawa-go, in both directions,** is marked **予約制** (*yoyaku-sei*, "reservation required"). The buses without reservations on this page only run between Shirakawa-go and Takayama.
 
 - **Reservations open one month before** the travel date.
 - **Online:** through *Hassha Oh-Line Net* (発車オ～ライネット), the Japanese bus booking site linked from the Nohi Bus timetable page.
 - **By phone:** Nohi Bus reservation centre, 0577-32-1688 (9:00 to 17:00), or Hokutetsu, 076-234-0123 (9:00 to 18:00).
-- For buses without reservations, the official page also links to a **mobile ticket** you can buy in advance.
+- The **mobile ticket** on the official page is only for the buses without reservations, so it does not cover the trip from Kanazawa.
 
-My advice: if your date is fixed, book a reserved bus for the way there and the way back. Shirakawa-go is a day where you do not want to stand at the station hoping for a seat, especially in autumn, on weekends, and in snow season.
+My advice: once your date is fixed, book the way there and the way back together. Shirakawa-go is a day where you do not want to stand at the station hoping for a seat, especially in autumn, on weekends, and in snow season.
 
 ## How much does it cost?
 
@@ -45,9 +46,9 @@ The official fare table lists Kanazawa Station West Exit to Shirakawa-go at **¥
 
 The bus has a luggage space underneath, but the official page says space is limited and **large bags may be refused**. Inside the bus, you are responsible for your own bags, and heavy items should not go on the overhead rack.
 
-At the village end, I could not find official information about luggage storage on the tourist association's site. So don't count on finding a place to leave a big suitcase there. If you are checking out of your hotel that day, ask the hotel to keep your bag, or put it in a locker at Kanazawa Station before you get on the bus. Then travel with a small daypack.
+At the village end, the tourist association lists coin lockers in the bus terminal and a luggage counter next to it, open **8:00 to 17:00**, from **¥500** for small and medium bags and **¥1,000** for large ones. That solves the village, but not the bus. If you are checking out of your hotel that day, ask the hotel to keep your bag, or put it in a locker at Kanazawa Station before you get on the bus. Then travel with a small daypack.
 
-If you are **moving on to Takayama** instead of coming back, the same route continues there (the official page says about 50 minutes from Shirakawa-go to Takayama). In that case you will have your bags with you, so book a reserved bus and pack as light as you can. My [Takayama day trip guide](/articles/takayama-day-trip/) covers the direct bus, fares and what to see there.
+If you are **moving on to Takayama** instead of coming back, the same route continues there (the official page says about 50 minutes from Shirakawa-go to Takayama). In that case you will have your bags with you, so book a reserved bus and pack as light as you can. My guide to [Kanazawa to Takayama via Shirakawa-go](/articles/kanazawa-shirakawago-takayama-route/) has the bus times that work and the luggage details, and my [Takayama day trip guide](/articles/takayama-day-trip/) covers the direct bus, fares and what to see there.
 
 ## What is there to do in Shirakawa-go?
 
