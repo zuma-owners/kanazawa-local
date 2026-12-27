@@ -48,7 +48,7 @@ If you have an allergy, say it early and show it in writing too. Spoken Japanese
 
 Useful words to put in front: *ebi* (shrimp), *kani* (crab), *kurumi* (walnut), *piinattsu* (peanut), *komugi* (wheat), *tamago* (egg). In Kanazawa, with so much seafood, the crab and shrimp ones are worth knowing. For a serious allergy, please also carry a written card in Japanese; a short phrase is not a guarantee.
 
-If you're vegetarian, the honest advice is that Japanese stocks often use fish (*dashi*), even in dishes that look like vegetables only. Asking *niku to sakana wa haitte imasu ka?* (nee-koo toh sah-kah-nah wah hait-teh ee-mass kah, "Does it contain meat or fish?") is a good start, but expect that some answers will be "a little, in the broth."
+If you're vegetarian, the honest advice is that Japanese stocks often use fish (*dashi*), even in dishes that look like vegetables only. Asking *niku to sakana wa haitte imasu ka?* (nee-koo toh sah-kah-nah wah hait-teh ee-mass kah, "Does it contain meat or fish?") is a good start, but expect that some answers will be "a little, in the broth." There are more phrases, and a note to show the staff, in my [vegetarian and vegan guide](/articles/vegetarian-vegan-kanazawa/).
 
 ## How do I pay?
 
