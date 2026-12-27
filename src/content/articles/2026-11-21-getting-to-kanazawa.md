@@ -50,7 +50,7 @@ JR West's English page for Tsuruga explains the gate:
 - **IC card only** (like ICOCA or Suica): touch it to pass, but this doesn't work on every section, so check before you rely on it.
 - **Tickets bought from the conductor on the train:** these won't go through the automatic gate. Show them to the staff.
 
-The word to look for on signs is **のりかえ** or **乗換** (*norikae*, "transfer"), next to **新幹線** (*Shinkansen*). If you have a big suitcase, use the elevators and don't stop to take photos on the way. The connection is timed, but it isn't long.
+The word to look for on signs is **のりかえ** or **乗換** (*norikae*, "transfer"), next to **新幹線** (*Shinkansen*). If you have a big suitcase, use the elevators and don't stop to take photos on the way. The connection is timed, but it isn't long. (Want a longer stop? See [what to do in Tsuruga between trains](/articles/tsuruga-stopover-guide/).)
 
 If you are going the other way, from Kanazawa to Kyoto or Osaka, it is the same in reverse: follow the signs for the limited express, **特急** (*tokkyū*), and the Thunderbird.
 
