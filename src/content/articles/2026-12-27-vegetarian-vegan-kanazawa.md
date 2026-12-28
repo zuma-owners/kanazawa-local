@@ -33,7 +33,7 @@ So "I'm vegetarian" is not enough. Say what you don't eat, and **say dashi by na
 | Dish | Why to ask |
 |---|---|
 | **Oden** (おでん) | Even the daikon and tofu sit in the broth, which is built on kelp **and dried fish** |
-| **Jibuni** (治部煮) | A thick stew of duck or chicken with vegetables, cooked in dashi |
+| **[Jibuni](/articles/kaga-cuisine-jibuni-guide/)** (治部煮) | A thick stew of duck or chicken with vegetables, cooked in dashi |
 | **Kabura-zushi** (かぶら寿し) | Looks like pickled turnip, but there's yellowtail inside |
 | **Kanazawa curry** (金沢カレー) | Even without the pork cutlet, a curry roux can contain lard, beef fat or meat extract |
 | **Vegetable tempura** (野菜天ぷら) | The batter often has egg, and the dipping sauce is often made with fish stock. Ask for salt |
