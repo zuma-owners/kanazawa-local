@@ -73,7 +73,7 @@ I think so, as long as you come prepared. Here is the honest trade-off.
 **What is harder in winter:**
 
 - **Wet feet and cold hands** if you don't pack for it.
-- **Delays on snowy days**, especially on buses and on day trips into the mountains.
+- **Delays on snowy days**, especially on buses and on day trips into the mountains. Here is [what to do when snow stops the trains](/articles/snow-train-delays-kanazawa/).
 - **Short days**, so fewer hours of daylight for walking around.
 
 If you are planning a day trip to the snowy villages of Shirakawa-go, book the bus early. Winter is the most popular season there. My [Shirakawa-go day trip guide](/articles/shirakawa-go-day-trip/) explains how.
