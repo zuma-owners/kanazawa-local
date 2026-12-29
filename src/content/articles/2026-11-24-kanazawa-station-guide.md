@@ -65,6 +65,8 @@ It is inside the station, and it is the best first stop if anything about your t
 - **What you can get:** city maps and leaflets in several languages, advice on sights, transport, hotels and restaurants, and directions for onward trips to places like Shirakawa-go, Takayama, Noto and Kaga. (For Noto, see [visiting the Noto Peninsula from Kanazawa now](/articles/visiting-noto-from-kanazawa/).)
 - **What you can buy or arrange:** the **1-day bus pass** and the same-day luggage delivery.
 
+Need to get online first? See [free Wi-Fi in Kanazawa](/articles/kanazawa-free-wifi-sim/) for the networks in the station and how to log in.
+
 ## Where do the buses and taxis leave from?
 
 **Kenrokuen Exit (East):**
