@@ -73,7 +73,7 @@ Higashi Chaya is a working neighbourhood, so the basics matter more here than in
 
 - **Don't eat while walking.** Kanazawa's tourism association says it plainly: in Japan, eating while you walk is generally seen as bad manners. If you buy a snack, ask the shop where you can eat it.
 - **Ask before you photograph** inside shops, and be careful with people's privacy. Many buildings are private homes or businesses, so don't open doors or step inside entrances that aren't shops.
-- **Take your rubbish with you.** There are very few public bins in Japan.
+- **Take your rubbish with you.** There are very few public bins in Japan. My [toilets and trash bins guide](/articles/public-toilets-trash-bins-kanazawa/) also shows how to check which toilets here are busy.
 - **Keep the street clear.** The lanes are narrow, so step to the side when you stop for photos.
 
 ## Say it in Japanese
