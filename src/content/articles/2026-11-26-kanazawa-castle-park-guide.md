@@ -55,7 +55,7 @@ Is it worth it? If you like wooden buildings and joinery, yes. If you only have 
 
 According to the prefecture's night-opening page, the park stays open from **sunset until 21:00 on Saturdays** and during busy seasons such as cherry-blossom time. Entry is free, through the Ishikawa Gate, Nezumita Gate and Gyokusen-inmaru entrances. The Gyokusen-inmaru garden is lit up on those evenings, and the outer stone walls are lit every night until 22:00.
 
-There are also seasonal light-up events shared with Kenrokuen, including a winter one. I have not found the official dates for winter 2027 yet, so see my [Kanazawa winter guide](/articles/kanazawa-winter-guide/) and check the official site closer to the time.
+There are also seasonal light-up events shared with Kenrokuen, including a winter one. For 2027 the winter dates are **February 6–10, 13, 20 and 27**, 18:00 to 21:00, free. My [winter light-up guide](/articles/kenrokuen-winter-light-up/) has the gates, music and buses.
 
 ## Can I get a free guide?
 
