@@ -21,7 +21,7 @@ place:
   closed: "December 31 and January 1, per Instagram (some listings say Tuesdays)"
   website: "https://www.instagram.com/moron__cafe/"
   verified: false
-  checkedDate: 2026-11-19
+  checkedDate: 2027-01-01
 ---
 
 MORON CAFE is in Nagamachi, the old samurai district a short walk from Korinbo. Most cafés in this part of Kanazawa are small and quiet. This one is big: one long, bright room with a high white ceiling, a clock hanging in the middle, and windows out to the street.

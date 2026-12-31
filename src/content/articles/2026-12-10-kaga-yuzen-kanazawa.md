@@ -74,7 +74,7 @@ The center offers three kinds of dyeing workshop (手作り体験). Prices are f
 
 **Do I need to book?** For **four people or fewer, no**: just come during reception hours. Groups of **five or more** should book at least **one week ahead**, by the email form on the official site or by phone (9:00–17:00). The English page says it accepts contact in English or Japanese.
 
-**Kimono wearing:** the official site also links to a kimono photo plan, but it's run by a separate organization, costs much more than the workshops, and the prices on the page were not clear when I checked. If you're interested, contact them directly through the official site.
+**Kimono wearing:** the official site also links to a kimono photo plan, but it's run by a separate organization, costs much more than the workshops, and the prices on the page were not clear when I checked. If you're interested, contact them directly through the official site. For ordinary one-day rental, see [how kimono rental works in Kanazawa](/articles/kimono-rental-kanazawa/).
 
 ## Say it in Japanese
 

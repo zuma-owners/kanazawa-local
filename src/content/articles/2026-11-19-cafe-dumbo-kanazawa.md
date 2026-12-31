@@ -3,8 +3,9 @@ title: "Cafe Dumbo: Brooklyn Coffee and Bagels on Kanazawa's Seseragi Street"
 subtitle: "A brick-front café near Korinbo with a bilingual menu, bagel sandwiches and a bright upstairs room."
 description: "Cafe Dumbo in Korinbo, Kanazawa: Brooklyn Roasting Company coffee, bagel sandwiches, an English and Japanese menu, hours, prices and tips from a local."
 pubDate: 2026-11-19
+updatedDate: 2027-01-01
 category: eat-drink
-tags: ["cafe", "coffee", "breakfast", "local favorites"]
+tags: ["cafe", "coffee", "lunch", "local favorites"]
 heroImage: "../../assets/articles/cafe-dumbo-kanazawa/08-bagel-latte-b.webp"
 heroAlt: "A café latte with heart latte art next to a bacon, egg and cheese bagel sandwich, on a wooden counter by a window with blinds"
 guideSummary: "A brick-front café on Seseragi Street near Korinbo, serving Brooklyn Roasting Company coffee and bagel sandwiches. The menu is in English and Japanese."
@@ -17,11 +18,11 @@ place:
   access: "A short walk from Korinbo bus stop"
   priceRange: "About ¥1,500 for a bagel sandwich and a latte"
   payment: "Credit cards and PayPay"
-  hours: "Weekdays 8:30–18:00, weekends 11:30–18:00, per the Seseragi Street shop listing (online listings differ, so check before you go)"
-  closed: "Tuesdays and some irregular days"
-  website: "https://seseragi-st.com/cafe_dumbo.html"
+  hours: "12:00–18:00, per the café's Instagram"
+  closed: "Sundays, Mondays, national holidays and some irregular days"
+  website: "https://www.instagram.com/cafe_dumbo/"
   verified: false
-  checkedDate: 2026-11-19
+  checkedDate: 2027-01-01
 ---
 
 DUMBO is a neighborhood in Brooklyn, New York. Cafe Dumbo is a small café on Seseragi Street in Kanazawa, a few minutes from Korinbo, and the name is not just for show: the coffee beans come from Brooklyn Roasting Company, and the food menu is built around bagels.
@@ -77,6 +78,6 @@ If you want to try a little Japanese:
 
 ## Local tip
 
-- **Check the hours before you go.** Online listings give different hours. The Seseragi Street shop listing says weekdays 8:30–18:00, weekends 11:30–18:00, closed Tuesdays and some irregular days. Weekday mornings are the time for a bagel breakfast.
+- **Check the hours before you go.** The café's Instagram now says 12:00–18:00, closed on Sundays, Mondays and national holidays, with some irregular days off too. Some older listings still show morning hours, so think of it as a lunch or afternoon stop.
 - **Go upstairs.** If the ground floor looks full, there is a lot more room up the stairs.
 - **Walk Seseragi Street.** The café is on a quiet street that runs along a small canal near Korinbo, with other shops and cafés nearby, so it is easy to fit into a walk downtown.

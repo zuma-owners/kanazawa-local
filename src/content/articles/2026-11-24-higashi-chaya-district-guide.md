@@ -67,6 +67,8 @@ The streets are public, so you can walk them at any hour. A few things to plan a
 
 A common one-day order is the garden early in the morning (my [Kenrokuen guide](/articles/kenrokuen-garden-guide/) explains free early entry), then Higashi Chaya in the afternoon. My [first-timer's itinerary](/articles/kanazawa-first-time-itinerary/) builds a full day around that.
 
+Want to dress for the street? See [how kimono rental works in Kanazawa](/articles/kimono-rental-kanazawa/), including the return times.
+
 ## Etiquette: how to be a good guest
 
 Higashi Chaya is a working neighbourhood, so the basics matter more here than in most places:

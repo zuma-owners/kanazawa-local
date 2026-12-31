@@ -3,7 +3,7 @@ title: "3 Local Cafés in Kanazawa Where You Can Order in English"
 subtitle: "A record café on the fifth floor, a Brooklyn-style bagel spot and a big bright café near the samurai district."
 description: "Three independent cafés in Kanazawa where ordering in English is easy, chosen by a local English coach: Kissa Bongo, Cafe Dumbo and MORON CAFE."
 pubDate: 2026-11-13
-updatedDate: 2026-11-19
+updatedDate: 2027-01-01
 category: eat-drink
 tags: ["cafe", "local favorites"]
 heroImage: "../../assets/articles/kanazawa-local-cafes-english/2026-11-13-bongo-01.webp"
@@ -20,12 +20,12 @@ places:
     access: "Short walk from Korinbo bus stop"
     priceRange: "About ¥1,400 for a hot sandwich and an iced coffee"
     payment: "Cards, e-money and QR payments accepted, per online listings (unverified)"
-    hours: "Café: weekdays 9:00–17:30, weekends 12:00–18:00. Becomes a music bar in the evening (bar hours unverified)"
-    closed: "Mondays"
+    hours: "Café: weekdays 9:00–17:30, weekends 12:00–18:00. Becomes a music bar in the evening (bar hours differ by day)"
+    closed: "No fixed day listed. The café posts a monthly schedule on Instagram"
     smoking: "(unverified)"
     website: "https://www.instagram.com/kissa_bongo/"
     verified: false
-    checkedDate: 2026-11-13
+    checkedDate: 2027-01-01
   - name: "Cafe Dumbo"
     nameJa: "CAFE DUMBO"
     area: korinbo
@@ -34,11 +34,11 @@ places:
     access: "A short walk from Korinbo bus stop"
     priceRange: "About ¥1,500 for a bagel sandwich and a latte"
     payment: "Credit cards and PayPay"
-    hours: "Weekdays 8:30–18:00, weekends 11:30–18:00, per the Seseragi Street shop listing (online listings differ)"
-    closed: "Tuesdays and some irregular days"
-    website: "https://seseragi-st.com/cafe_dumbo.html"
+    hours: "12:00–18:00, per the café's Instagram"
+    closed: "Sundays, Mondays, national holidays and some irregular days"
+    website: "https://www.instagram.com/cafe_dumbo/"
     verified: false
-    checkedDate: 2026-11-19
+    checkedDate: 2027-01-01
   - name: "MORON CAFE"
     nameJa: "MORON CAFE（モランカフェ）"
     area: korinbo
@@ -51,12 +51,12 @@ places:
     closed: "December 31 and January 1, per Instagram (some listings say Tuesdays)"
     website: "https://www.instagram.com/moron__cafe/"
     verified: false
-    checkedDate: 2026-11-19
+    checkedDate: 2027-01-01
 ---
 
 Kanazawa has plenty of famous cafés, the kind with a line out the door and a matcha parfait on every table. This list is not about those. These are small, independent places where locals actually sit down, and where you can order without pointing and hoping for the best.
 
-All three are independent, all three have menus you can read in English, and all three are within walking distance of Korinbo, so you could visit them in one day: breakfast at one, lunch at another, an afternoon coffee at the third.
+All three are independent, all three have menus you can read in English, and all three are within walking distance of Korinbo, so you could visit them in one day: breakfast at MORON CAFE or Bongo, lunch at Cafe Dumbo, an afternoon coffee at the one you have left.
 
 ## 1. Kissa Bongo: a record café on the fifth floor
 
@@ -89,7 +89,7 @@ If you want to try a little Japanese anyway, this one works anywhere:
 ### Local tip
 
 - **Look up.** The café is on the fifth floor, so look for the building, not a shop front at street level.
-- **Day and night are different.** The café hours and the bar hours are not the same. Bongo is closed on Mondays, and it is worth checking the café's Instagram before you go.
+- **Day and night are different.** The café hours and the bar hours are not the same. The café posts a monthly schedule on Instagram, so check it before you go.
 
 
 ## 2. Cafe Dumbo: Brooklyn coffee and bagels on Seseragi Street
@@ -106,7 +106,7 @@ Yes. The menu is in English with Japanese underneath, and it is posted outside t
 
 ### Local tip
 
-- **Weekday mornings are best** for a bagel breakfast. Online listings give different hours, so check before you go.
+- **Come for lunch or in the afternoon.** The café's Instagram says it opens at 12:00 and closes on Sundays, Mondays and national holidays.
 - Read more: [Cafe Dumbo: Brooklyn Coffee and Bagels on Kanazawa's Seseragi Street](/articles/cafe-dumbo-kanazawa/)
 
 ## 3. MORON CAFE: a big, bright café in Nagamachi

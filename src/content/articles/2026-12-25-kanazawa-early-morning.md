@@ -86,7 +86,7 @@ But every shop sets its own hours. At 7:30 you'll find some restaurants open and
 
 **Over New Year,** the market's notice says fresh-food shops open early on December 31 and close as they sell out. Only about 20 shops, mostly restaurants, plan to open on January 1, and the market is back together on **January 5**. More in my [Omicho guide](/articles/omicho-market-guide/).
 
-If you'd rather have coffee and a bagel, [Cafe Dumbo](/articles/cafe-dumbo-kanazawa/) in Korinbo is listed as opening at 8:30 on weekdays, and later on weekends. It's closed on Tuesdays.
+If you'd rather have coffee and a muffin, [MORON CAFE](/articles/moron-cafe-kanazawa/) in Nagamachi opens at 9:00.
 
 ## Is Higashi Chaya worth seeing early?
 
