@@ -78,6 +78,7 @@ If mornings are not for you, aim for **late afternoon**, an hour or two before c
 **By season:**
 
 - **Winter (November to March):** the famous *yukitsuri*, rope supports that protect the pine branches from heavy snow, go up from November 1 each year. On a snowy morning this is the Kanazawa postcard. My [winter guide](/articles/kanazawa-winter-guide/) explains what to wear and what changes in the city.
+- **Late February to mid-March:** the [plum blossoms](/articles/kenrokuen-plum-blossoms/), on the south side of the garden.
 - **Spring:** cherry blossom season, with free days and light-ups. Also the busiest time of the year.
 - **Autumn:** maples, and usually another round of light-ups.
 
