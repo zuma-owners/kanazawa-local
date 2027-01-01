@@ -52,6 +52,7 @@ There are a few doors open to visitors, though:
 
 - The **Kanazawa City Tourism Association** holds geisha performances for the public in the three districts on **designated Saturdays**. Dates are announced on its official site, Visit Kanazawa, so check there while you plan.
 - **Kaikaro** lists geisha performances and events that the general public can join. Details and dates are on its official site.
+- On **February 3**, geisha dance at Utasu Shrine, just beyond the district, for the free [Setsubun festival](/articles/setsubun-kanazawa/).
 
 If you do see a geiko on the street, she is most likely on her way to work. Give her space, and don't block her way for a photo.
 

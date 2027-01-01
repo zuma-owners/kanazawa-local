@@ -38,7 +38,7 @@ It's an hour long and outdoors, so dress warmly. My [winter guide](/articles/kan
 
 This is the one I'd plan a February trip around. Kenrokuen and Kanazawa Castle Park open in the evening for the **winter illuminations**, part of a series the prefecture calls "The Four Seasons of Kanazawa Castle and Kenrokuen Garden." The tourism association lists **February 6–10, 13, 20 and 27, 2027, 18:00–20:45** (the gardens close at 21:00), with **free entry**. If there's snow on the ropes and the lanterns, it's the classic winter picture of Kanazawa. My [winter light-up guide](/articles/kenrokuen-winter-light-up/) covers the gates, music nights and buses back.
 
-Also in February: **Setsubun** at Utasu Shrine on **February 3**, from about 12:00 to 15:00, free. Setsubun is the day before the old start of spring, when people throw beans to drive out bad luck. And on **Friday, February 5, 2027**, the mountain village of Shiramine lights candles inside hundreds of snowmen for one night: see my [Shiramine Snowman Festival guide](/articles/shiramine-snowman-festival/).
+Also in February: **Setsubun** at Utasu Shrine on **February 3**, from about 12:00 to 15:00, free. The geisha dance is at 14:30 and the bean throwing at 14:45: see my [Setsubun in Kanazawa guide](/articles/setsubun-kanazawa/). Setsubun is the day before the old start of spring, when people throw beans to drive out bad luck. And on **Friday, February 5, 2027**, the mountain village of Shiramine lights candles inside hundreds of snowmen for one night: see my [Shiramine Snowman Festival guide](/articles/shiramine-snowman-festival/).
 
 ## March and April: cherry blossoms
 
