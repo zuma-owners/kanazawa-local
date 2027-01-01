@@ -43,7 +43,7 @@ There are **892 coin lockers in five locations**, inside the station and its sho
 - **Fees per day:** small ¥500, medium ¥700, large ¥1,000, extra large ¥1,100.
 - **Payment:** cash, or a Japanese transport IC card such as Suica or ICOCA.
 
-If you need your bag back late at night or before an early train, use A, B or C. The other two close at 22:00.
+If you need your bag back late at night or before an early train, use A, B or C. The other two close at 22:00. Coming in on a late train? See [arriving in Kanazawa late at night](/articles/arriving-late-kanazawa/).
 
 ### The staffed left-luggage counter
 

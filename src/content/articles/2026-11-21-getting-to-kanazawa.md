@@ -38,7 +38,7 @@ When the line opened, the fastest Osaka to Kanazawa time was reported as **2 hou
 Two things to know:
 
 - **The Thunderbird is all reserved.** JR West made the Thunderbird and the Shirasagi all-reserved in March 2024. Buy a ticket with a seat, not a non-reserved one.
-- **The timetable is built around the change.** The Thunderbird and the Tsurugi are timed to connect, even at night: in the timetable announced for the opening, the last Tsurugi of the day connected with the last Thunderbird and Shirasagi. You don't need to plan a long gap.
+- **The timetable is built around the change.** The Thunderbird and the Tsurugi are timed to connect, even at night: in the timetable announced for the opening, the last Tsurugi of the day connected with the last Thunderbird and Shirasagi. You don't need to plan a long gap. Travelling in the evening? See [arriving in Kanazawa late at night](/articles/arriving-late-kanazawa/) for the last trains and buses.
 
 ## How does the change at Tsuruga work?
 
