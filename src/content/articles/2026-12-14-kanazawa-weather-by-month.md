@@ -60,6 +60,7 @@ Tsuyu doesn't mean rain every day. It means many cloudy, humid days with rain on
 - **April–May and October–November:** a light jacket for the evenings. Temperatures drop quickly after sunset, especially in March, April and November.
 - **June–September:** breathable clothes, a hat, sunscreen and a water bottle. In June and July, add shoes you don't mind getting wet.
 - **Shoes you can slip on and off.** In temples, teahouses and some restaurants, you take your shoes off. Laces in a wet winter entrance are no fun.
+- **Fewer clothes than you think.** You can wash on the way. My [laundry guide](/articles/laundry-in-kanazawa/) explains how coin laundries work and what the buttons mean.
 
 For trips in winter, I'd also choose your hotel with the weather in mind. My [where to stay guide](/articles/where-to-stay-kanazawa/) compares the station area, where the buses start, with downtown, where you can walk to dinner.
 
