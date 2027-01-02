@@ -113,7 +113,7 @@ I'd say yes. The city's network is only in Kanazawa. If you're heading to [Shira
 
 Look for a network called **00000JAPAN** (five zeros). In a major disaster, participating Wi-Fi providers can open this free network to everyone. It has no encryption, so use it for safety messages and news, not for passwords or payments.
 
-JR also says its shinkansen Wi-Fi can be used without registration in a large-scale disaster.
+JR also says its shinkansen Wi-Fi can be used without registration in a large-scale disaster. For what to do in the first minutes and where the shelters are, see my [earthquake guide](/articles/earthquake-in-kanazawa/).
 
 ## Say it in Japanese
 
